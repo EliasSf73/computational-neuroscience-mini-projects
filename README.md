@@ -48,3 +48,22 @@ Each folder contains MATLAB code and a report summarizing the methodology and re
 
 ---
 
+
+## Browse the projects
+
+| Project | Code and reports |
+| --- | --- |
+| LIF neuron dynamics | [Project 1](comp_neuro_projects/project1/) |
+| Hodgkin–Huxley and coupled neurons | [Project 2](comp_neuro_projects/project2/) |
+| Decision-making and signal detection | [Project 3](comp_neuro_projects/project3/) |
+| Neural entropy and spike statistics | [Project 4](comp_neuro_projects/project4/) |
+| Poisson spiking and receptive fields | [Midterm](comp_neuro_projects/midterm_project/) |
+| Izhikevich dynamics and learning | [Final](comp_neuro_projects/Final_project/) |
+
+## Reproducing the simulations
+
+Clone the repository, open the selected subfolder under `comp_neuro_projects/`, and consult its report before running the MATLAB scripts. Run scripts from their own project directory so relative data paths resolve. The reports document model equations, parameters, figures and interpretation; they are the starting point for reproducing the results.
+
+MATLAB is required. Toolbox and version requirements are not yet fully documented, and the simulations have not been independently rerun for this README update. These are course-based modeling exercises, not a claim of novel research.
+
+Related: [mathematical modeling and biological data analysis](https://github.com/EliasSf73/Mathematical-modeling-project).
