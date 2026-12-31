@@ -1,18 +1,22 @@
 # Computational neuroscience
 
-I used MATLAB to study how neurons respond to input, how spike trains encode information and how synaptic weights change with spike timing. These projects were part of Theoretical Neuroscience at KAIST (BCS304).
+These MATLAB simulations are from Theoretical Neuroscience at KAIST (BCS304). I studied how neurons respond to input, how spike trains carry information and how synaptic timing affects learning.
 
-| Project | What I studied |
+| Project | Experiments |
 | --- | --- |
-| [Leaky integrate-and-fire neurons](comp_neuro_projects/project1/) | How input current and noise affect firing rate |
-| [Hodgkin-Huxley dynamics](comp_neuro_projects/project2/) | Action potentials and coupling between neurons |
-| [Signal detection and decision making](comp_neuro_projects/project3/) | Stimulus discrimination and ROC curves |
-| [Information in spike trains](comp_neuro_projects/project4/) | Entropy and spike timing statistics |
-| [Neural variability and visual receptive fields](comp_neuro_projects/midterm_project/) | Poisson processes, Fano factors and Gabor filters |
-| [Spike timing and synaptic plasticity](comp_neuro_projects/Final_project/) | Izhikevich neurons, STDP and spike pattern classification |
+| [Leaky integrate-and-fire neurons](leaky-integrate-and-fire/) | Measure firing near threshold and compare the response to constant current and background noise. |
+| [Neuron excitability and synaptic coupling](excitability-and-synaptic-coupling/) | Compare Hodgkin-Huxley and integrate-and-fire response curves, then examine synchrony under excitatory and inhibitory coupling. |
+| [Spike statistics and visual receptive fields](spike-statistics-and-receptive-fields/) | Estimate the Fano factor, analyze interspike intervals and reconstruct Gabor filters from stimulus responses. |
+| [Entropy of spike counts](spike-count-entropy/) | Compare empirical and analytical entropy for Poisson and geometric spike counts. |
+| [Signal detection and decision thresholds](signal-detection/) | Vary the decision threshold and measure hit rates, false alarms and ROC curves. |
+| [Spiking, plasticity and perceptron learning](spiking-plasticity-and-learning/) | Compare bursting and fast-spiking inputs, plot a spike timing dependent plasticity window and train an AND perceptron. |
 
-## Running a simulation
+## Running the simulations
 
-Open the project folder in MATLAB and set it as the working directory. Use the accompanying report to match the simulation parameters to the figures.
+Open a project directory in MATLAB and set it as the working directory. Start with the report in that directory to match each figure to its parameters. The plots from noisy simulations can vary between runs.
 
-[Related projects in mathematical modeling](https://github.com/EliasSf73/Mathematical-modeling-project)
+For example, run [the current response simulation](leaky-integrate-and-fire/noisy_fi_curve.m) to compare firing rates with and without background noise. For visual coding, start with [the Gabor filter](spike-statistics-and-receptive-fields/gabor_receptive_field.m) and then try [reverse correlation](spike-statistics-and-receptive-fields/reverse_correlation.m).
+
+The original files include two identical Fano factor scripts, two copies of the spike statistics guide and an empty MATLAB file. The duplicate copies and empty placeholder are labeled accordingly.
+
+[Mathematical modeling of biological systems](https://github.com/EliasSf73/Mathematical-modeling-project)
